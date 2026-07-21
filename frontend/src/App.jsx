@@ -32,7 +32,7 @@ function App() {
 
       const data = await res.json();
 
-      await new Promise(resolve => setTimeout(resolve, 3000));
+      
 
       //  my backend returns { critique: "..." }
       setRoast(data.critique);

@@ -1,15 +1,18 @@
-const express = require('express');
-const cors = require("cors");
-const roast = require("./roast");
+// const express = require('express');
+import express from 'express'
+// const cors = require("cors");
+import cors from 'cors'
+// const roast = require("./roast");
+import {roast} from './roast.js'
 const app = express();
 app.use(cors());
 app.use(express.json());
 
 
-app.post('/roastplayer',(req,res)=>{
+app.post('/roastplayer',async (req,res)=>{
      const player = req.body.category;
         
-     const getRoast = roast(player);
+     const getRoast = await roast(player);
      res.json({
         critique:getRoast
      })
