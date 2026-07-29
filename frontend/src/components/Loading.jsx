@@ -1,33 +1,43 @@
 import { useEffect, useState } from "react";
 
 const messages = [
-  "👨‍🍳 Cooking...",
-  "🔥 Sharpening insults...",
-  "😂 Finding embarrassing moments...",
-  "💀 Charging emotional damage...",
-  "🔥 Almost done...",
+  "🔥 Reading profile...",
+  "😂 Looking at repositories...",
+  "👨‍🍳 Cooking the roast...",
+  "💀 Finding embarrassing commits...",
+  "🔥 Finalizing..."
 ];
 
-function Loading() {
-  const [index, setIndex] = useState(0);
+export default function Loading() {
 
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setIndex((prev) => (prev + 1) % messages.length);
-    }, 1200);
+  const [index,setIndex] = useState(0);
 
-    return () => clearInterval(interval);
-  }, []);
+  useEffect(()=>{
+
+    const interval = setInterval(()=>{
+
+      setIndex(prev => (prev+1)%messages.length);
+
+    },700);
+
+    return ()=>clearInterval(interval);
+
+  },[]);
 
   return (
+
     <div className="loading">
-      <div className="fire">
-        🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
-      </div>
 
       <h2>{messages[index]}</h2>
-    </div>
-  );
-}
 
-export default Loading;
+      <div className="fire">
+
+        🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
+
+      </div>
+
+    </div>
+
+  )
+
+}
