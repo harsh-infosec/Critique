@@ -44,13 +44,16 @@ const repoUrl = profile.repos_url;
                       followers: profile.followers,
                       following: profile.following,
                       publicRepos: profile.public_repos,
-                      joined: accountDate,
-                      topRepositories:[repos[0],repos[1]]
-                                 
-
+                      joined: accountDate
+                  
                   }
+               
+               const generatedRoast = await roast(githubObj);
+               
 
-                  console.log(githubObj)
+              await res.json({roast: generatedRoast})
+               
+               
 
 
    
