@@ -1,8 +1,7 @@
-html,
-body,
-#root{
-    height:100%;
-}
-body{
-  margin:0;
-}
+* { box-sizing: border-box; }
+html { min-width: 320px; background: #070711; }
+body { margin: 0; min-width: 320px; min-height: 100vh; font-family: "Space Grotesk", sans-serif; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+::selection { background: #a78bfa; color: #070711; }
