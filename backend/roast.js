@@ -42,7 +42,7 @@ Use exactly this structure:
   "roast": [
     "Roast line one",
     "Roast line two",
-    "Roast line three"
+    
     
   ],
   "verdict": "A short final verdict",
