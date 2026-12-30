@@ -38,7 +38,7 @@ Return ONLY valid JSON. Do not use markdown fences or add text outside JSON.
 
 Use exactly this structure:
 {
-  "headline": "A short, funny headline about this profile",
+  "headline": "A crisp, funny, mocking headline for the profile page",
   "roast": [
     "Roast line one",
     "Roast line two",

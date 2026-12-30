@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;650;700;750&display=swap');
+
+:root {
+  color-scheme: dark;
+  --bg: #111210;
+  --surface: #191a17;
+  --surface-raised: #20211d;
+  --surface-soft: #24251f;
+  --line: #34362f;
+  --line-strong: #505248;
+  --text: #f1f0e9;
+  --muted: #a4a69b;
+  --subtle: #74776c;
+  --accent: #ef704f;
+  --accent-strong: #ff8a68;
+  --accent-ink: #1b100c;
+  --danger: #ff8b82;
+  --success: #a9c99b;
+  --font-ui: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, monospace;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 20px; --s6: 24px; --s8: 32px; --s10: 40px; --s12: 48px; --s14: 56px; --s16: 64px;
+  --r-control: 6px; --r-card: 12px;
+  --shadow: 0 18px 50px rgb(0 0 0 / 18%);
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f4f3ee; --surface: #fffefa; --surface-raised: #f8f7f1; --surface-soft: #eeede6;
+  --line: #ddddd3; --line-strong: #b7b8ac; --text: #20211d; --muted: #62655b; --subtle: #777a70;
+  --accent: #c94e32; --accent-strong: #a93b24; --accent-ink: #fffaf6;
+  --danger: #a52f2a; --success: #416d3c; --shadow: 0 18px 50px rgb(30 30 20 / 8%);
+}
